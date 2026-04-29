@@ -1,0 +1,1286 @@
+/* Reset and base styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #f5f5f5;
+}
+
+@keyframes gradientShift {
+    0% {
+        background-position: 0% 50%;
+    }
+
+    50% {
+        background-position: 100% 50%;
+    }
+
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+@keyframes slideInFromLeft {
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes slideAllFromLeft {
+    from {
+        opacity: 0;
+        transform: translateX(-30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Header Styles */
+header {
+    background-color: #4682B4;
+    /* Light Blue */
+    color: white;
+    padding: 1rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.logo-container {
+    flex: 1;
+}
+
+.logo {
+    height: 70px;
+    width: auto;
+    max-width: 100%;
+}
+
+.left-logo {
+    float: left;
+}
+
+.right-logo {
+    float: right;
+}
+
+.title {
+    font-size: 2rem;
+    font-weight: bold;
+    text-align: center;
+    flex: 2;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    justify-content: flex-end;
+    flex: 1;
+}
+
+nav ul li {
+    margin-left: 2rem;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s ease;
+    position: relative;
+}
+
+nav ul li a:hover {
+    color: #ccc;
+}
+
+
+
+nav ul li a.active {
+    color: #FFD700;
+    /* NCC Gold */
+}
+
+/* Section Styles */
+section {
+    padding: 4rem 0;
+}
+
+/* ANO Section Styles */
+.ano-section {
+    background-color: rgba(255, 255, 255, 0.95);
+    padding: 2rem 0;
+    backdrop-filter: blur(5px);
+    border-bottom: 1px solid #eee;
+}
+
+.ano-header {
+    text-align: center;
+    padding: 1rem;
+    background-color: #87CEEB;
+    color: white;
+    border-radius: 8px;
+    margin-bottom: 1rem;
+    transition: all 0.3s ease;
+}
+
+.ano-header:hover {
+    background-color: #4682B4;
+    transform: translateY(-2px);
+}
+
+.ano-header h2 {
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.ano-info {
+    max-width: 800px;
+    /* Increased from 600px to allow wider paragraphs */
+    margin: 0 auto;
+    padding: 1.5rem;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.ano-content h3 {
+    color: #4682B4;
+    text-align: center;
+    margin-bottom: 1.5rem;
+    font-size: 1.4rem;
+}
+
+.ano-content p {
+    margin-bottom: 1rem;
+    padding: 0.8rem;
+    background-color: #f8f9fa;
+    border-radius: 5px;
+    border-left: 4px solid #87CEEB;
+    max-width: 100%;
+    /* Allow full width for longer lines */
+    line-height: 1.6;
+    /* Improve readability */
+}
+
+.motto-title,
+.aim-title,
+.cardinals-title {
+    color: #4682B4;
+    font-size: 1.2rem;
+    margin-bottom: 0.5rem;
+    font-weight: bold;
+}
+
+.motto-content,
+.aim-content {
+    color: #333;
+    font-size: 1rem;
+    margin-bottom: 1.5rem;
+    padding: 0.5rem 0;
+    line-height: 1.6;
+}
+
+.cardinals-list {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+}
+
+.cardinal-item {
+    color: #333;
+    font-size: 1rem;
+    margin-bottom: 1.5rem;
+    padding: 0.5rem 0;
+    line-height: 1.6;
+}
+
+.ano-content a {
+    color: #4682B4;
+    text-decoration: none;
+}
+
+.ano-content a:hover {
+    text-decoration: underline;
+}
+
+.ano-photo {
+    text-align: center;
+    margin-bottom: 1.5rem;
+}
+
+.ano-photo img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    object-position: center 40%;
+    border: 3px solid #87CEEB;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    background-color: #f0f0f0;
+    /* Fallback background */
+    display: block;
+    margin: 0 auto;
+}
+
+
+
+.home-section {
+    background: url('bg.png') no-repeat center center;
+    background-size: 150%;
+    color: white;
+    text-align: center;
+    min-height: 80vh;
+    display: flex;
+    align-items: flex-start;
+    padding-top: 2rem;
+}
+
+.home-section h1 {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+    color: #ffffff;
+}
+
+.home-section .container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Animation classes */
+.activity-card,
+.info-item {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+.members-grid .member-card {
+    opacity: 0;
+    transform: translateX(-20px);
+    /* Start slightly to the left */
+    animation: slideInFromLeft 0.6s forwards;
+    /* Animate each card */
+}
+
+/* Add staggered delay for each card */
+.members-grid .member-card:nth-child(1) {
+    animation-delay: 0.1s;
+}
+
+.members-grid .member-card:nth-child(2) {
+    animation-delay: 0.2s;
+}
+
+.members-grid .member-card:nth-child(3) {
+    animation-delay: 0.3s;
+}
+
+.members-grid .member-card:nth-child(4) {
+    animation-delay: 0.4s;
+}
+
+.members-grid .member-card:nth-child(5) {
+    animation-delay: 0.5s;
+}
+
+.members-grid .member-card:nth-child(6) {
+    animation-delay: 0.6s;
+}
+
+.members-grid .member-card:nth-child(n+7) {
+    animation-delay: 0.7s;
+}
+
+/* NCC Section specific width adjustments */
+#ncc .ano-info {
+    max-width: 900px;
+    /* Even wider for NCC content */
+}
+
+/* NCC Section Headings - Simultaneous slide from left */
+#ncc .ano-header h2 {
+    opacity: 0;
+    transform: translateX(-30px);
+    animation: slideAllFromLeft 0.8s forwards;
+    animation-delay: 0.2s;
+}
+
+#ncc .ncc-objectives h3 {
+    opacity: 0;
+    transform: translateX(-25px);
+    animation: slideAllFromLeft 0.7s forwards;
+    animation-delay: 0.4s;
+    color: #4682B4;
+    margin: 1.5rem 0 1rem 0;
+    font-size: 1.4rem;
+    text-align: center;
+}
+
+/* NCC Objectives List */
+.ncc-objectives {
+    margin: 2rem 0;
+    padding: 1.5rem;
+    background: linear-gradient(135deg, #f8f9fa 0%, #ffffff 100%);
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    border: 1px solid #e9ecef;
+}
+
+/* Leadership Skills Featured Item */
+.objective-item {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    padding: 1.5rem;
+    margin-bottom: 1.5rem;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+    border-left: 5px solid #4682B4;
+    transition: transform 0.3s ease;
+}
+
+.objective-item:hover {
+    transform: translateX(-5px);
+}
+
+.objective-image {
+    flex: 0 0 120px;
+}
+
+.objective-image img {
+    width: 100%;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+.objective-content {
+    flex: 1;
+}
+
+.objective-content h4 {
+    color: #4682B4;
+    margin: 0 0 0.5rem 0;
+    font-size: 1.3rem;
+}
+
+.objective-content p {
+    margin: 0;
+    color: #666;
+    line-height: 1.5;
+}
+
+.click-hint {
+    margin-top: 0.5rem;
+    font-size: 0.85rem;
+    color: #4682B4;
+    font-style: italic;
+    opacity: 0.8;
+}
+
+.objective-image.hidden {
+    display: none;
+}
+
+.objective-image.visible {
+    display: block;
+    animation: fadeIn 0.5s ease;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: scale(0.8);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+/* Clickable area styling */
+#leadership-item {
+    cursor: pointer;
+}
+
+#leadership-item:hover {
+    background-color: #f0f8ff;
+    /* Light blue hover effect */
+}
+
+.objectives-list {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1rem;
+}
+
+.objectives-list li {
+    padding: 0.8rem 1.2rem;
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+    transition: all 0.3s ease;
+    position: relative;
+    border-left: 4px solid #4682B4;
+    list-style: none;
+}
+
+.objectives-list li:hover {
+    transform: translateX(-5px);
+    box-shadow: 0 4px 12px rgba(70, 130, 180, 0.15);
+}
+
+.objectives-list li:before {
+    content: "•";
+    color: #4682B4;
+    font-weight: bold;
+    margin-right: 0.5rem;
+    font-size: 1.2rem;
+}
+
+#leadership-item {
+    cursor: pointer;
+}
+
+.objective-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    gap: 1rem;
+}
+
+.objective-icon {
+    flex: 0 0 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #e3f2fd;
+    border-radius: 50%;
+    border: 2px solid #4682B4;
+}
+
+.objective-icon img {
+    width: 24px;
+    height: 24px;
+    object-fit: contain;
+}
+
+.icon-text {
+    font-size: 20px;
+    line-height: 1;
+}
+
+.simple-objective .objective-header {
+    cursor: default;
+}
+
+.simple-objective .objective-content {
+    width: 100%;
+}
+
+.objective-title {
+    font-weight: 600;
+    color: #4682B4;
+    flex: 1;
+    text-align: left;
+}
+
+.objectives-list li {
+    padding: 0.8rem 1.2rem;
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+    transition: all 0.3s ease;
+    position: relative;
+    border-left: 4px solid #4682B4;
+    list-style: none;
+}
+
+.objectives-list li:hover {
+    transform: translateX(-5px);
+    box-shadow: 0 4px 12px rgba(70, 130, 180, 0.15);
+}
+
+.simple-objective:hover {
+    transform: translateX(-5px);
+    box-shadow: 0 4px 12px rgba(70, 130, 180, 0.15);
+    cursor: pointer;
+}
+
+.objectives-list li:before {
+    content: "•";
+    color: #4682B4;
+    font-weight: bold;
+    margin-right: 0.5rem;
+    font-size: 1.2rem;
+}
+
+.simple-objective .objective-header .toggle-icon {
+    display: none;
+}
+
+.toggle-icon {
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: #4682B4;
+    transition: transform 0.3s ease;
+}
+
+#leadership-item.active .toggle-icon {
+    transform: rotate(45deg);
+}
+
+.objective-details {
+    margin-top: 0.8rem;
+    padding-top: 0.8rem;
+    border-top: 1px solid #eee;
+}
+
+.objective-details p {
+    margin: 0 0 1rem 0;
+    color: #666;
+    line-height: 1.5;
+}
+
+.objective-image {
+    margin-top: 0.8rem;
+}
+
+.objective-image img {
+    width: 100%;
+    max-width: 200px;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+    transform: scale(0.9);
+    /* Zoom out image slightly */
+    transition: transform 0.3s ease;
+}
+
+.objective-image img:hover {
+    transform: scale(0.95);
+    /* Slight zoom on hover */
+}
+
+.hidden {
+    display: none;
+}
+
+.visible {
+    display: block;
+    animation: fadeIn 0.5s ease;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: scale(0.8);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+.activity-card.animate,
+.info-item.animate {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Mobile menu button */
+.mobile-menu-button {
+    display: none;
+    font-size: 1.5rem;
+    cursor: pointer;
+    padding: 0.5rem;
+}
+
+.about-section {
+    background-color: rgba(248, 249, 250, 0.9);
+    padding: 3rem 0;
+    backdrop-filter: blur(5px);
+    overflow: visible;
+    /* Allow scroll buttons to be visible */
+}
+
+.about-section h2,
+.activities-section h2,
+.contact-section h2 {
+    text-align: center;
+    font-size: 2rem;
+    margin-bottom: 2rem;
+    color: #4682B4;
+    /* Light Blue */
+}
+
+.about-content {
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.info-item {
+    background-color: white;
+    padding: 1rem;
+    margin-bottom: 1rem;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.info-item a {
+    color: #4682B4;
+    /* Light Blue */
+    text-decoration: none;
+}
+
+.info-item a:hover {
+    text-decoration: underline;
+}
+
+.members-grid {
+    display: flex;
+    flex-wrap: nowrap;
+    /* Changed to nowrap for horizontal scrolling */
+    justify-content: flex-start;
+    gap: 2rem;
+    padding: 1rem;
+    max-width: 100%;
+    margin: 0 auto;
+    scroll-behavior: smooth;
+    scrollbar-width: thin;
+    scrollbar-color: #4682B4 #f0f0f0;
+    overflow-x: auto;
+    /* Allow horizontal scrolling */
+    overflow-y: hidden;
+    /* Hide vertical scrollbar */
+    position: relative;
+    /* Needed for scroll buttons */
+}
+
+.members-grid::-webkit-scrollbar {
+    height: 8px;
+}
+
+.members-grid::-webkit-scrollbar-track {
+    background: #f0f0f0;
+    border-radius: 4px;
+}
+
+.members-grid::-webkit-scrollbar-thumb {
+    background: #4682B4;
+    border-radius: 4px;
+}
+
+.member-card {
+    flex: 0 0 auto;
+    background-color: white;
+    border-radius: 8px;
+    overflow: hidden;
+    min-width: 220px;
+    /* Increased width to accommodate full names */
+    max-width: 250px;
+    /* Increased max width for longer names */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    margin-right: 1rem;
+    /* Add spacing between cards */
+}
+
+.member-card:hover {
+    transform: translateY(-5px) scale(1.05);
+    /* Added slight scale on hover for horizontal layout */
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+.member-image {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    overflow: hidden;
+    margin: 1rem auto;
+    border: 3px solid #87CEEB;
+}
+
+.member-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+/* Specific adjustment for member3 to zoom face more prominently */
+.member3-card .member-image img {
+    object-position: center 30%;
+    object-fit: cover;
+    transform: scale(1.3);
+    transition: transform 0.3s ease;
+}
+
+/* Add hover effect for even more zoom */
+.member3-card:hover .member-image img {
+    transform: scale(1.4);
+}
+
+/* Alternative selector for zoomable faces */
+.zoomable-face {
+    object-position: center 30%;
+    object-fit: cover;
+    transform: scale(1.3);
+    transition: transform 0.3s ease;
+}
+
+.zoomable-face:hover {
+    transform: scale(1.4);
+}
+
+/* Enhanced zoomed state */
+.zoomable-face.zoomed {
+    transform: scale(2.0) !important;
+    cursor: pointer;
+    border: 2px solid #4682B4;
+    box-shadow: 0 0 25px rgba(70, 130, 180, 0.7);
+    z-index: 10;
+    position: relative;
+}
+
+/* Apply same styling to member2 as member3 for consistency with enhanced zoom */
+.member2-card .member-image img {
+    object-position: center 30%;
+    object-fit: cover;
+    transform: scale(1.6);
+    transition: transform 0.3s ease;
+    background: #f0f0f0;
+    /* Fallback background */
+}
+
+/* Add enhanced hover effect for member2 */
+.member2-card:hover .member-image img {
+    transform: scale(1.8);
+}
+
+/* Ensure member2 container is visible */
+.member2-card .member-image {
+    border: 3px solid #4682B4;
+    /* More prominent border */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    /* Add shadow for visibility */
+}
+
+/* Adjust member4 image with slight zoom */
+.member-card:nth-child(4) .member-image img {
+    object-position: center 30%;
+    object-fit: cover;
+    transform: scale(1.1);
+    transition: transform 0.3s ease;
+    background: #f0f0f0;
+    /* Fallback background */
+}
+
+/* Add hover effect for member4 */
+.member-card:nth-child(4):hover .member-image img {
+    transform: scale(1.3);
+}
+
+/* Specific adjustment for member5 to move face down and add slight zoom */
+.member-card:nth-child(5) .member-image img {
+    object-position: center 30%;
+    object-fit: cover;
+    transform: scale(1.1);
+}
+
+/* Specific adjustment for member11 to show full face with zoom out */
+.member-card:nth-child(11) .member-image img {
+    object-position: center 25%;
+    /* Move face up to be fully visible */
+    object-fit: cover;
+    transform: scale(1.0);
+    /* Zoomed out to normal size */
+}
+
+/* NCC Benefits Grid Styles */
+.ncc-benefits-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1.5rem;
+    margin-top: 2rem;
+    padding: 1rem 0;
+}
+
+.benefit-card {
+    background: linear-gradient(135deg, #ffffff 0%, #f8f9fa 100%);
+    border-radius: 12px;
+    padding: 1.5rem;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+    border: 1px solid #e9ecef;
+}
+
+.benefit-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(70, 130, 180, 0.2);
+    border-color: #4682B4;
+}
+
+.benefit-icon {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+    filter: drop-shadow(2px 2px 4px rgba(0, 0, 0, 0.1));
+}
+
+.benefit-card h3 {
+    color: #4682B4;
+    margin: 0.5rem 0 1rem 0;
+    font-size: 1.2rem;
+    font-weight: 600;
+}
+
+.benefit-card p {
+    color: #666;
+    margin: 0;
+    font-size: 0.95rem;
+    line-height: 1.5;
+}
+
+/* Scroll buttons for members grid */
+.scroll-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: rgba(70, 130, 180, 0.8);
+    /* Semi-transparent blue */
+    color: white;
+    border: none;
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    font-size: 18px;
+    cursor: pointer;
+    z-index: 10;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background-color 0.3s ease;
+}
+
+.scroll-btn:hover {
+    background-color: rgba(70, 130, 180, 1);
+    /* Solid blue on hover */
+}
+
+.left-scroll-btn {
+    left: 10px;
+}
+
+.right-scroll-btn {
+    right: 10px;
+}
+
+/* Adjust members section to accommodate scroll buttons */
+#members {
+    position: relative;
+    overflow: visible;
+    /* Allow scroll buttons to be visible */
+}
+
+.member-name h3 {
+    margin: 0.5rem 0;
+    padding: 0 1rem 1rem;
+    color: #4682B4;
+    white-space: nowrap;
+    /* Keep names on single line */
+    overflow: visible;
+    /* Show full names instead of truncating */
+    text-overflow: clip;
+    text-align: center;
+    /* Center align text in horizontal layout */
+    font-size: 0.9rem;
+    /* Slightly smaller font for longer names */
+}
+
+/* Specific styling for member3 */
+.member-card:nth-child(3) .member-name h3 {
+    white-space: nowrap;
+    text-overflow: clip;
+    font-size: 0.9rem;
+}
+
+.activities-section {
+    background-color: white;
+}
+
+.activities-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.activity-card {
+    background-color: #f8f9fa;
+    padding: 1.5rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+}
+
+.activity-card:hover {
+    transform: translateY(-5px);
+}
+
+.activity-card h3 {
+    color: #4682B4;
+    /* Light Blue */
+    margin-bottom: 0.5rem;
+}
+
+.contact-section {
+    background-color: rgba(248, 249, 250, 0.9);
+    padding: 3rem 0;
+    backdrop-filter: blur(5px);
+}
+
+.contact-info {
+    max-width: 500px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.contact-item {
+    background-color: white;
+    padding: 1rem;
+    margin-bottom: 1rem;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.contact-item a {
+    color: #4682B4;
+    /* Light Blue */
+    text-decoration: none;
+}
+
+.contact-item a:hover {
+    text-decoration: underline;
+}
+
+/* Footer Styles */
+footer {
+    background-color: #4682B4;
+    /* Light Blue */
+    color: white;
+    text-align: center;
+    padding: 1.5rem 0;
+}
+
+/* NCC Camps Section */
+.ncc-camps {
+    margin: 2rem 0;
+    padding: 1.5rem;
+    background: linear-gradient(135deg, #f8f9fa 0%, #ffffff 100%);
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    border: 1px solid #e9ecef;
+}
+
+.ncc-camps h3 {
+    color: #4682B4;
+    margin: 0 0 1.5rem 0;
+    font-size: 1.4rem;
+    text-align: center;
+}
+
+.camps-slider {
+    display: flex;
+    flex-wrap: nowrap;
+    justify-content: flex-start;
+    gap: 2rem;
+    margin: 0 auto;
+    scroll-behavior: smooth;
+    scrollbar-width: thin;
+    scrollbar-color: #4682B4 #f0f0f0;
+    overflow-x: auto;
+    overflow-y: hidden;
+    position: relative;
+}
+
+.camps-slider::-webkit-scrollbar {
+    height: 8px;
+}
+
+.camps-slider::-webkit-scrollbar-track {
+    background: #f0f0f0;
+    border-radius: 4px;
+}
+
+.camps-slider::-webkit-scrollbar-thumb {
+    background: #4682B4;
+    border-radius: 4px;
+}
+
+/* Removed .camps-content wrapper to match members structure */
+
+.camp-item {
+    flex: 0 0 auto;
+    background-color: white;
+    border-radius: 8px;
+    overflow: hidden;
+    min-width: 220px;
+    /* Increased width to accommodate full names */
+    max-width: 250px;
+    /* Increased max width for longer names */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    margin-right: 1rem;
+    /* Add spacing between cards */
+}
+
+.camp-item:hover {
+    transform: translateY(-5px) scale(1.05);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+.camp-item h4 {
+    color: #4682B4;
+    margin: 0 0 1rem 0;
+    font-size: 1.1rem;
+    font-weight: 600;
+    text-align: center;
+}
+
+.camp-item p {
+    margin: 0;
+    color: #666;
+    line-height: 1.5;
+    font-size: 0.95rem;
+    text-align: left;
+}
+
+
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        text-align: center;
+        padding: 1rem;
+    }
+
+    .ncc-benefits-grid {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+    }
+
+    .benefit-card {
+        padding: 1.2rem;
+    }
+
+    .benefit-icon {
+        font-size: 2rem;
+    }
+
+    .objectives-list {
+        grid-template-columns: 1fr;
+        gap: 0.8rem;
+    }
+
+    .objectives-list li {
+        padding: 0.6rem 1rem;
+        font-size: 0.9rem;
+    }
+
+    .objective-item {
+        flex-direction: column;
+        text-align: center;
+        gap: 1rem;
+    }
+
+    .objective-image {
+        flex: 0 0 100px;
+    }
+
+    .objective-image img {
+        height: 100px;
+    }
+
+    .logo-container {
+        display: flex;
+        justify-content: space-between;
+        width: 100%;
+        margin-bottom: 1rem;
+    }
+
+    .logo {
+        height: 60px;
+    }
+
+    .title {
+        order: 2;
+        flex: none;
+        margin: 1rem 0;
+    }
+
+    nav {
+        order: 3;
+        width: 100%;
+        display: none;
+    }
+
+    nav.mobile-active {
+        display: block;
+    }
+
+    nav ul {
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+
+    nav ul li {
+        margin: 0.5rem 0;
+        width: 100%;
+        text-align: center;
+    }
+
+    .mobile-menu-button {
+        display: block;
+        position: absolute;
+        top: 1rem;
+        right: 1rem;
+        z-index: 101;
+    }
+
+    .home-section {
+        padding: 2rem 0;
+        min-height: auto;
+    }
+
+    .home-section h1 {
+        font-size: 2rem;
+    }
+
+    .motto {
+        font-size: 1.2rem;
+    }
+
+    .aim {
+        font-size: 1rem;
+    }
+
+    section {
+        padding: 2rem 0;
+    }
+
+    .about-section h2,
+    .activities-section h2,
+    .contact-section h2 {
+        font-size: 1.5rem;
+    }
+
+    .activities-grid {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .container {
+        padding: 0 15px;
+    }
+
+    .home-section h1 {
+        font-size: 1.8rem;
+    }
+
+    .motto {
+        font-size: 1.1rem;
+    }
+
+    nav ul li {
+        margin: 0.5rem;
+    }
+
+    .info-item,
+    .contact-item {
+        padding: 0.8rem;
+        font-size: 0.9rem;
+    }
+}
+
+/* Training Schedules Section */
+.training-schedules {
+    margin-top: 4rem;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    justify-content: center;
+    align-items: center;
+}
+
+.schedule-link {
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+    padding: 0.7rem 1.5rem;
+    background: rgba(255, 255, 255, 0.9);
+    color: #4682B4;
+    text-decoration: none;
+    border-radius: 10px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    min-width: 550px;
+    justify-content: center;
+}
+
+.schedule-link:hover {
+    transform: translateY(-3px) scale(1.05);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+    background: white;
+}
+
+.schedule-icon {
+    font-size: 1.5rem;
+}
+
+.schedule-text {
+    font-size: 1rem;
+}
