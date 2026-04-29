@@ -159,3 +159,6 @@ web/
 ## Support
 
 For issues or questions, please check the server console logs for detailed error messages.
+=======
+# NCC
+>>>>>>> 4b759f163ecfd3692bddfec2ae721a274d3c3bae
